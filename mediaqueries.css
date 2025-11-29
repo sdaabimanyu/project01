@@ -1,0 +1,677 @@
+@media screen and (max-width: 1200px) {
+    
+}
+
+@media screen and (max-width: 1076px) {
+
+     .dashboard{
+    .header{
+        padding: 0px 120px;
+
+        .links{
+            ul {
+                column-gap: 10px;
+            }
+        }
+        
+        
+    }
+
+    .content {
+        .content_icon {
+            img{
+                width: 450px;
+            }
+        }
+    }
+}
+
+.vacation_plan {
+        .vacation_plan_title {
+            .palm_tree_logo {
+                img {
+                    right: 250px;
+                    top: -100px;
+                }
+            }
+        }
+    }
+}
+
+@media screen and (max-width: 1024px) {
+    .dashboard{
+    .header{
+        padding: 0px 120px;
+
+        .links{
+            ul {
+                column-gap: 10px;
+            }
+        }
+         .content {
+        .content_para{
+            h1{
+                font-size: 25px;
+            }
+            p{
+                font-size: 12px;
+            }
+        }
+    }
+        
+        
+        
+    }
+    .content {
+        .content_icon {
+            img{
+                width: 450px;
+            }
+        }
+    }
+}
+
+    .vacation_plan {
+        .vacation_plan_title {
+            h1 {
+                font-size: 30px;
+            }
+            .palm_tree_logo {
+                img {
+                    right: 250px;
+                    top: -100px;
+                }
+            }
+        }
+
+        .nxt_btn {
+            top: 230px;
+            right: 110px;
+        }
+    }   
+    
+    .about_us {
+        
+        padding: 140px 110px;
+
+        
+
+        .about_us_title {
+            
+
+            h1 {
+                
+            }
+            p {
+                
+            }
+        }
+
+        .nxt_btn {
+            
+        }
+
+        .about_us_card {
+            
+        }
+    }
+    .footer {
+        padding: 60px 200px;
+        .subscribe {
+            .subscribe_container {
+                padding: 30px 10px ;
+                background-size: 250px,80px;
+
+                h1 {
+                font-size: 25px;
+            }
+            }
+        }
+        .footer_content {
+            .foot_2_half {
+                column-gap: 10px;
+            }
+        }
+    }
+}
+
+
+
+@media screen and (max-width: 768px) {
+    .to_do_square{
+        height: 250px;
+        width: 250px;
+        background-color:#ffffff;
+        border-radius: 5px;
+        border: #E1E1E1 solid 1.5px;
+        padding: 5px;
+    }
+
+    .discounts_card_container{
+    height: 290px;
+    width: 180px;
+    border-radius: 8px;
+    border: #E1E1E1 solid 2px;
+}
+
+    .dashboard{
+    .header{
+        padding: 0px 80px;
+        box-sizing: border-box;
+        
+        .links{
+            display: none;
+            visibility: hidden;
+
+            ul {
+                column-gap: 10px;
+            }
+        }
+        
+    }
+    .content {
+        .content_para{
+            h1{
+                font-size: 25px;
+            }
+            p{
+                font-size: 14px;
+            }
+        }
+        .content_icon {
+            img{
+                width: 350px;
+            }
+        }
+    
+    }
+    .filter {
+            .filter_container {
+                width: 450px;
+                column-gap: 35px;
+                p{
+                    display: none;
+                    visibility: hidden;
+                }
+                button {
+                    width: 90px;
+                    height: 30px;
+                }
+            }
+        }
+    }
+    .things_you_need {
+    .to_do_list {
+        padding:20px ;
+        column-gap: 15px;
+        box-sizing: border-box;
+
+        h3 {
+            font-size: 13px;
+        }
+
+        .sign_up{
+
+            .line{
+                display: none;
+                visibility: hidden;
+            }
+            .icon{
+                height: 25px;
+            }
+        }
+        .worth_of_money{
+            .line{
+                display: none;
+                visibility: hidden;
+            }
+
+            .icon{
+                height: 25px;
+            }
+            
+        }
+
+        .exciting_travel{
+            padding-left: 20px;
+            .line{
+               display: none;
+                visibility: hidden;
+            }
+
+            .icon{
+                height: 25px;
+            }
+        }
+    }
+}
+
+.deals_discounts{
+       padding-top: 50px;
+    padding-bottom: 50px;
+    background-color: #FEFCFB;
+
+    .discounts_title{
+        h1{
+            font-size: 26px;
+        }
+
+        p{
+            font-size: 11px;
+        }
+    }
+    .discounts_card{
+        padding: 20px;
+        .discounts_card_container{
+            position: relative;
+            h3{
+                text-align: center;
+                font-size: 16px;
+                padding-right: 10px;
+            }
+            img{
+                width: 100%;
+                background-size: cover ;
+            }
+
+            .ratings{
+                position: absolute;
+                right: 16px;
+                bottom: 35px;
+            }
+            .location{
+                position: absolute;
+                left: 13px;
+                bottom: 30px;
+                font-size: 13px;
+                
+                i{
+                    padding-right: 3px;
+                    font-size: 12px;
+                }
+            }
+
+            .price{
+                position: absolute;
+                left: 12px;
+                bottom: 3px;
+                column-gap: 3px;
+                
+            }
+        }
+    }
+}
+
+.vacation_plan {
+        .vacation_plan_title{
+            position: relative;
+            h1 {
+                font-size: 30px;
+            }
+            .palm_tree_logo {
+            img {
+               display: none;
+               visibility: hidden;
+            }
+        }
+        }
+
+        .nxt_btn {
+            top: 230px;
+            right: 40px;
+        }
+    }
+
+    .about_us {
+        
+        display: block;
+        padding: 60px 0px;
+        padding-bottom: 300px;
+
+        .about_us_title {
+            text-align: center;
+
+            h1 {
+                font-size: 28px;
+            }
+            p {
+                font-size: 10px;
+            }
+        }
+
+        .nxt_btn {
+            justify-content: center;
+        }
+
+        .about_us_card {
+            padding-left: 150px;
+
+            
+        }
+    }
+
+    .footer {
+        padding: 60px 30px;
+        .subscribe {
+            .subscribe_container {
+                padding: 30px 10px ;
+                background-size: 250px,80px;
+
+                h1 {
+                font-size: 25px;
+            }
+            }
+        }
+        .footer_content {
+            .foot_2_half {
+                column-gap: 10px;
+            }
+        }
+    }
+
+}
+
+@media screen and (max-width: 600px) {
+    .to_do_square{
+        height: 150px;
+        width: 150px;
+        background-color:#ffffff;
+        border-radius: 5px;
+        border: #E1E1E1 solid 1.5px;
+        padding: 5px;
+    }
+    .discounts_card_container{
+    height: 250px;
+    width: 180px;
+    border-radius: 8px;
+    border: #E1E1E1 solid 2px;
+}
+    
+    .dashboard{
+    .header{
+        padding: 0px 50px;
+        
+        
+    }
+    .content_para{
+    
+            p{
+                display: none;
+                visibility: hidden;
+            }
+        }
+
+        .filter {
+            .filter_container {
+                width: 350px;
+                column-gap: 5px;
+                p{
+                    display: none;
+                    visibility: hidden;
+                }
+                button {
+                    width: 90px;
+                    height: 30px;
+                }
+            }
+        }
+
+    }
+    
+    .things_you_need{
+        padding-right:20px ;
+    
+    .to_do{
+        margin-right: 0px;
+        column-gap: 0px;
+        .to_do_topic{
+            text-align: center;
+            h1{
+                font-size:x-large;
+            }
+
+            p{
+                font-size: 12px;
+                color: #666666;
+                line-height: 10px;
+            }
+        }
+
+        .to_do_img{
+        position: relative;
+        width: 30%;
+
+        img{
+            position: absolute;
+            top: 2cqw;
+            left: 10px;
+            height: 85px;
+        }
+    }
+
+        
+    }
+    .to_do_list {
+        padding:20px ;
+        column-gap: 15px;
+        box-sizing: border-box;
+
+        h3 {
+            font-size: 13px;
+        }
+
+        p {
+            display: none;
+            visibility: hidden;
+        }
+
+        .sign_up{
+
+            .line{
+                display: none;
+                visibility: hidden;
+            }
+            .icon{
+                height: 25px;
+            }
+        }
+        .worth_of_money{
+            .line{
+                display: none;
+                visibility: hidden;
+            }
+
+            .icon{
+                height: 25px;
+            }
+            
+        }
+
+        .exciting_travel{
+            padding-left: 20px;
+            .line{
+               display: none;
+                visibility: hidden;
+            }
+
+            .icon{
+                height: 25px;
+            }
+        }
+    }
+    
+
+
+
+        
+    }
+
+    .deals_discounts{
+       padding-top: 50px;
+    padding-bottom: 50px;
+    background-color: #FEFCFB;
+
+    .discounts_title{
+        h1{
+            font-size: 26px;
+        }
+
+        p{
+            font-size: 11px;
+        }
+    }
+    .discounts_card{
+        padding: 20px;
+        .discounts_card_container{
+            position: relative;
+            h3{
+                text-align: center;
+                font-size: 16px;
+                padding-right: 10px;
+            }
+            img{
+                width: 100%;
+                background-size: cover ;
+            }
+
+            .ratings{
+                position: absolute;
+                left: 16px;
+                bottom: 65px;
+            }
+            .location{
+                position: absolute;
+                left: 13px;
+                bottom: 30px;
+                font-size: 13px;
+                
+                i{
+                    padding-right: 3px;
+                    font-size: 12px;
+                }
+            }
+
+            .price{
+                position: absolute;
+                left: 12px;
+                bottom: 3px;
+                column-gap: 3px;
+                
+            }
+        }
+    }
+}
+
+    .vacation_plan {
+        padding-bottom: 100px;
+        .vacation_plan_title{
+            h1 {
+                font-size: 30px;
+            }
+            .palm_tree_logo {
+            img {
+                display: none;
+                visibility: hidden;
+            }
+        }
+        }
+
+        .nxt_btn {
+            top: 230px;
+            right: 50px;
+        }
+
+        .plan_container {
+            column-gap: 4px;
+            padding-left: 10px ;
+            .plan_card{
+                height: 100px;
+                width: 150px;
+
+                .card_top {
+                    h3 {
+                        font-size: 12px;
+                    }
+                }
+
+                .card_bottom {
+                    p {
+                        font-size: 10px;
+                    }
+                }
+            }
+        }
+    }
+
+    .about_us {
+        height: 100vw;
+        display: block;
+        padding: 60px 0px;
+
+        .about_us_title {
+            text-align: center;
+
+            h1 {
+                font-size: 28px;
+            }
+            p {
+                font-size: 10px;
+            }
+        }
+
+        .nxt_btn {
+            justify-content: center;
+        }
+
+        .about_us_card {
+            padding-left: 20px;
+
+            .aboutlogo {
+                display: none;
+                visibility: hidden;
+            }
+        }
+    }
+
+    .latest_blog {
+        h1 {
+            font-size: 26px;
+        }
+        .blog_container {
+            column-gap: 10px;
+            padding-left: 10px;
+        }
+
+        .slider_dot {
+        column-gap: 10px;
+        align-items: center;
+        i {
+            font-size: 6px;
+            color:#c7c7c6;
+        }
+        .middle_dot {
+            color: #FA7436;
+            font-size: 7px;
+        }
+    }
+    }
+
+    .footer {
+        padding: 60px 30px;
+        .subscribe {
+            .subscribe_container {
+                padding: 30px 10px ;
+                background-size: 250px,80px;
+
+                h1 {
+                font-size: 25px;
+            }
+            }
+        }
+        .footer_content {
+            .foot_2_half {
+                column-gap: 10px;
+            }
+        }
+    }
+}
